@@ -12,7 +12,7 @@ namespace CapaDatos
     using System;
     using System.Collections.Generic;
     
-    public partial class VOLUNTARIO
+    public partial class VOLUNTARIO : IEquatable<VOLUNTARIO>
     {
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2214:DoNotCallOverridableMethodsInConstructors")]
         public VOLUNTARIO()
@@ -37,6 +37,12 @@ namespace CapaDatos
         public string ESTADO_VOLUNTARIO { get; set; }
         public Nullable<short> CURSO_CICLOS { get; set; }
         public string NOMBRE_CICLOS { get; set; }
+
+        // TODO: Revisar si es necesario personalizar el ToString(). Dependiendo de lo que necesitemos
+        public override string ToString()
+        {
+            return $"Nombre: {NOMBRE}, Apellido1:{APELLIDO1}, Apellido2: {APELLIDO2} - ({DNI})";
+        }
     
         public virtual CICLO CICLO { get; set; }
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
@@ -45,5 +51,16 @@ namespace CapaDatos
         public virtual ICollection<HABILIDADE> HABILIDADES { get; set; }
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
         public virtual ICollection<INTERES> INTERESES { get; set; }
+
+        public override bool Equals(object obj)
+        {
+            return Equals(obj as VOLUNTARIO);
+        }
+
+        public bool Equals(VOLUNTARIO other)
+        {
+            return !(other is null)&&
+                   DNI==other.DNI;
+        }
     }
 }

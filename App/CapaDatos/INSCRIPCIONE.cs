@@ -12,7 +12,7 @@ namespace CapaDatos
     using System;
     using System.Collections.Generic;
     
-    public partial class INSCRIPCIONE
+    public partial class INSCRIPCIONE : IEquatable<INSCRIPCIONE>
     {
         public INSCRIPCIONE()
         {
@@ -25,5 +25,24 @@ namespace CapaDatos
     
         public virtual ACTIVIDADE ACTIVIDADE { get; set; }
         public virtual VOLUNTARIO VOLUNTARIO { get; set; }
+
+        public override string ToString()
+        {
+            return $"El voluntario {VOLUNTARIO} con dni {DNI_VOLUNTARIO} está inscrito a la actividad: {CODACTIVIDAD}. Estado: {ESTADO} ";
+        }
+        public override bool Equals(object obj)
+        {
+            return Equals(obj as INSCRIPCIONE);
+        }
+
+        public bool Equals(INSCRIPCIONE other)
+        {
+            return !(other is null)&&
+                   id==other.id;
+        }
+
+
     }
+
+
 }

@@ -12,7 +12,7 @@ namespace CapaDatos
     using System;
     using System.Collections.Generic;
     
-    public partial class HABILIDADE
+    public partial class HABILIDADE : IEquatable<HABILIDADE>
     {
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2214:DoNotCallOverridableMethodsInConstructors")]
         public HABILIDADE()
@@ -28,5 +28,26 @@ namespace CapaDatos
         public virtual ICollection<ACTIVIDADE> ACTIVIDADES { get; set; }
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
         public virtual ICollection<VOLUNTARIO> VOLUNTARIOS { get; set; }
+
+        public override string ToString()
+        {
+            return $"{nombre}";
+        }
+        public override bool Equals(object obj)
+        {
+            return Equals(obj as HABILIDADE);
+        }
+
+        public bool Equals(HABILIDADE other)
+        {
+            return !(other is null)&&
+                   id==other.id;
+        }
+
+        public override int GetHashCode()
+        {
+            return 1877310944+id.GetHashCode();
+        }
     }
+
 }

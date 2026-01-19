@@ -12,7 +12,7 @@ namespace CapaDatos
     using System;
     using System.Collections.Generic;
     
-    public partial class CICLO
+    public partial class CICLO : IEquatable<CICLO>
     {
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2214:DoNotCallOverridableMethodsInConstructors")]
         public CICLO()
@@ -25,5 +25,23 @@ namespace CapaDatos
     
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
         public virtual ICollection<VOLUNTARIO> VOLUNTARIOS { get; set; }
+
+        public override string ToString()
+        {
+            return $"{CURSO}{NOMBRE}";
+        }
+        public override bool Equals(object obj)
+        {
+            return Equals(obj as CICLO);
+        }
+
+        public bool Equals(CICLO other)
+        {
+            return !(other is null)&&
+                   CURSO==other.CURSO&&
+                   NOMBRE==other.NOMBRE;
+        }
     }
+
+
 }

@@ -12,7 +12,7 @@ namespace CapaDatos
     using System;
     using System.Collections.Generic;
     
-    public partial class NECESIDADE
+    public partial class NECESIDADE : IEquatable<NECESIDADE>
     {
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2214:DoNotCallOverridableMethodsInConstructors")]
         public NECESIDADE()
@@ -25,5 +25,20 @@ namespace CapaDatos
     
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
         public virtual ICollection<ACTIVIDADE> ACTIVIDADES { get; set; }
+
+        public override string ToString()
+        {
+            return $"{nombre}";
+        }
+        public override bool Equals(object obj)
+        {
+            return Equals(obj as NECESIDADE);
+        }
+
+        public bool Equals(NECESIDADE other)
+        {
+            return !(other is null)&&
+                   id==other.id;
+        }
     }
 }

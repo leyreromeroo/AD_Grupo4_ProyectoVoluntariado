@@ -12,7 +12,7 @@ namespace CapaDatos
     using System;
     using System.Collections.Generic;
     
-    public partial class OD
+    public partial class OD : IEquatable<OD>
     {
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2214:DoNotCallOverridableMethodsInConstructors")]
         public OD()
@@ -27,5 +27,20 @@ namespace CapaDatos
     
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
         public virtual ICollection<ACTIVIDADE> ACTIVIDADES { get; set; }
+        public override string ToString()
+        {
+            return $"ODS {id}:{nombre} - {descripcion}";
+        }
+
+        public override bool Equals(object obj)
+        {
+            return Equals(obj as OD);
+        }
+
+        public bool Equals(OD other)
+        {
+            return !(other is null)&&
+                   id==other.id;
+        }
     }
 }

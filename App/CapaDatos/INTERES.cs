@@ -12,7 +12,7 @@ namespace CapaDatos
     using System;
     using System.Collections.Generic;
     
-    public partial class INTERES
+    public partial class INTERES : IEquatable<INTERES>
     {
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2214:DoNotCallOverridableMethodsInConstructors")]
         public INTERES()
@@ -25,5 +25,20 @@ namespace CapaDatos
     
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
         public virtual ICollection<VOLUNTARIO> VOLUNTARIOS { get; set; }
+
+        public override string ToString()
+        {
+            return $"{nombre}";
+        }
+        public override bool Equals(object obj)
+        {
+            return Equals(obj as INTERES);
+        }
+
+        public bool Equals(INTERES other)
+        {
+            return !(other is null)&&
+                   id==other.id;
+        }
     }
 }
