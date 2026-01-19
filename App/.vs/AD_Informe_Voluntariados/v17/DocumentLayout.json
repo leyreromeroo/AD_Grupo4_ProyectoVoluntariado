@@ -1,0 +1,417 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|c:\\users\\leyre\\desktop\\ad_grupo4_proyectovoluntariado\\ad_grupo4_proyectovoluntariado\\app\\capadatos\\gestioninformes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\gestioninformes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capadatos\\modelovoluntariado.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\modelovoluntariado.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|c:\\users\\leyre\\desktop\\ad_grupo4_proyectovoluntariado\\ad_grupo4_proyectovoluntariado\\app\\capadatos\\inscripcione.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\inscripcione.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capadatos\\interes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\interes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capadatos\\voluntario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\voluntario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capadatos\\organizacione.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\organizacione.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capadatos\\od.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\od.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capadatos\\necesidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\necesidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capadatos\\modelovoluntariado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\modelovoluntariado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capadatos\\habilidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\habilidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capadatos\\ciclo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\ciclo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capadatos\\actividade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\actividade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capadatos\\modelovoluntariado.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\modelovoluntariado.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capadatos\\modelovoluntariado.edmx.diagram||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\modelovoluntariado.edmx.diagram||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capadatos\\modelovoluntariado.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\modelovoluntariado.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capadatos\\modelovoluntariado.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\modelovoluntariado.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0693D576-D29A-4651-B72F-6140E97DD1F3}|Entidades\\Entidades.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\entidades\\modelsvoluntariado.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0693D576-D29A-4651-B72F-6140E97DD1F3}|Entidades\\Entidades.csproj|solutionrelative:entidades\\modelsvoluntariado.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capadatos\\modelovoluntariado.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\modelovoluntariado.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0693D576-D29A-4651-B72F-6140E97DD1F3}|Entidades\\Entidades.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\entidades\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0693D576-D29A-4651-B72F-6140E97DD1F3}|Entidades\\Entidades.csproj|solutionrelative:entidades\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capadatos\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C0086FF6-C289-4BC9-A982-090C548C74BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0693D576-D29A-4651-B72F-6140E97DD1F3}|Entidades\\Entidades.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\entidades\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0693D576-D29A-4651-B72F-6140E97DD1F3}|Entidades\\Entidades.csproj|solutionrelative:entidades\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1F10821-FCCD-4B60-99D9-7E616416D87B}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\capapresentacion\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1F10821-FCCD-4B60-99D9-7E616416D87B}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CapaDatos\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GestionInformes.cs",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\GestionInformes.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\GestionInformes.cs",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\GestionInformes.cs",
+              "RelativeToolTip": "CapaDatos\\GestionInformes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T11:27:34.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VOLUNTARIO.cs",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\VOLUNTARIO.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\VOLUNTARIO.cs",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\VOLUNTARIO.cs",
+              "RelativeToolTip": "CapaDatos\\VOLUNTARIO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T10:49:06.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ORGANIZACIONE.cs",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ORGANIZACIONE.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\ORGANIZACIONE.cs",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ORGANIZACIONE.cs",
+              "RelativeToolTip": "CapaDatos\\ORGANIZACIONE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T10:49:00.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OD.cs",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\OD.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\OD.cs",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\OD.cs",
+              "RelativeToolTip": "CapaDatos\\OD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T10:48:58.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NECESIDADE.cs",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\NECESIDADE.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\NECESIDADE.cs",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\NECESIDADE.cs",
+              "RelativeToolTip": "CapaDatos\\NECESIDADE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T10:48:56.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "INTERES.cs",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\INTERES.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\INTERES.cs",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\INTERES.cs",
+              "RelativeToolTip": "CapaDatos\\INTERES.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T10:48:47.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ModeloVoluntariado.cs",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ModeloVoluntariado.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\ModeloVoluntariado.cs",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ModeloVoluntariado.cs",
+              "RelativeToolTip": "CapaDatos\\ModeloVoluntariado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T10:48:44.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "INSCRIPCIONE.cs",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\INSCRIPCIONE.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\INSCRIPCIONE.cs",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\INSCRIPCIONE.cs",
+              "RelativeToolTip": "CapaDatos\\INSCRIPCIONE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T10:48:27.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HABILIDADE.cs",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\HABILIDADE.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\HABILIDADE.cs",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\HABILIDADE.cs",
+              "RelativeToolTip": "CapaDatos\\HABILIDADE.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T10:48:25.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CICLO.cs",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\CICLO.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\CICLO.cs",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\CICLO.cs",
+              "RelativeToolTip": "CapaDatos\\CICLO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T10:48:05.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ACTIVIDADE.cs",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ACTIVIDADE.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\ACTIVIDADE.cs",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ACTIVIDADE.cs",
+              "RelativeToolTip": "CapaDatos\\ACTIVIDADE.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T10:47:55.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ModeloVoluntariado.tt",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ModeloVoluntariado.tt",
+              "RelativeDocumentMoniker": "CapaDatos\\ModeloVoluntariado.tt",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ModeloVoluntariado.tt",
+              "RelativeToolTip": "CapaDatos\\ModeloVoluntariado.tt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-19T10:47:51.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ModeloVoluntariado.edmx.diagram",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ModeloVoluntariado.edmx.diagram",
+              "RelativeDocumentMoniker": "CapaDatos\\ModeloVoluntariado.edmx.diagram",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ModeloVoluntariado.edmx.diagram",
+              "RelativeToolTip": "CapaDatos\\ModeloVoluntariado.edmx.diagram",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-19T10:47:49.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ModeloVoluntariado.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ModeloVoluntariado.Designer.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\ModeloVoluntariado.Designer.cs",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ModeloVoluntariado.Designer.cs",
+              "RelativeToolTip": "CapaDatos\\ModeloVoluntariado.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T10:47:47.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ModeloVoluntariado.Context.cs",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ModeloVoluntariado.Context.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\ModeloVoluntariado.Context.cs",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ModeloVoluntariado.Context.cs",
+              "RelativeToolTip": "CapaDatos\\ModeloVoluntariado.Context.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T10:47:04.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ModeloVoluntariado.Context.tt",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ModeloVoluntariado.Context.tt",
+              "RelativeDocumentMoniker": "CapaDatos\\ModeloVoluntariado.Context.tt",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ModeloVoluntariado.Context.tt",
+              "RelativeToolTip": "CapaDatos\\ModeloVoluntariado.Context.tt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-19T10:47:01.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ModelsVoluntariado.Context.tt",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\Entidades\\ModelsVoluntariado.Context.tt",
+              "RelativeDocumentMoniker": "Entidades\\ModelsVoluntariado.Context.tt",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\Entidades\\ModelsVoluntariado.Context.tt",
+              "RelativeToolTip": "Entidades\\ModelsVoluntariado.Context.tt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-19T10:15:00.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\Entidades\\App.config",
+              "RelativeDocumentMoniker": "Entidades\\App.config",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\Entidades\\App.config",
+              "RelativeToolTip": "Entidades\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-19T10:06:50.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ModeloVoluntariado.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\ModeloVoluntariado.edmx",
+              "RelativeDocumentMoniker": "CapaDatos\\ModeloVoluntariado.edmx",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\CapaPresentacion\\CapaDatos\\ModeloVoluntariado.edmx [Diagram1]",
+              "RelativeToolTip": "..\\..\\CapaPresentacion\\CapaDatos\\ModeloVoluntariado.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-01-19T09:59:51.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\App.config",
+              "RelativeDocumentMoniker": "CapaDatos\\App.config",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\App.config",
+              "RelativeToolTip": "CapaDatos\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-19T09:56:39.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\Entidades\\Class1.cs",
+              "RelativeDocumentMoniker": "Entidades\\Class1.cs",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\Entidades\\Class1.cs",
+              "RelativeToolTip": "Entidades\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:24:36.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\Class1.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\Class1.cs",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaDatos\\Class1.cs",
+              "RelativeToolTip": "CapaDatos\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:24:08.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\AD_Grupo4_ProyectoVoluntariado\\App\\CapaPresentacion\\Form1.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\Form1.cs",
+              "ToolTip": "C:\\Users\\leyre\\Desktop\\AD_Grupo4_ProyectoVoluntariado\\CapaPresentacion\\CapaPresentacion\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\CapaPresentacion\\CapaPresentacion\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T08:59:01.44Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
