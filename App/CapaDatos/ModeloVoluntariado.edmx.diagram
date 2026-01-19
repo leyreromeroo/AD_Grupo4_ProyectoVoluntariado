@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="6b83ad920ce7426b80177d713639926a" Name="Diagram1">
+        <EntityTypeShape EntityType="PROYECTOINTERModel.ACTIVIDADE" Width="1.5" PointX="3" PointY="4.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PROYECTOINTERModel.CICLO" Width="1.5" PointX="5.25" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="PROYECTOINTERModel.doctrine_migration_versions" Width="1.5" PointX="7.75" PointY="8.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="PROYECTOINTERModel.HABILIDADE" Width="1.5" PointX="5.25" PointY="4.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="PROYECTOINTERModel.INSCRIPCIONE" Width="1.5" PointX="9.75" PointY="4.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PROYECTOINTERModel.INTERES" Width="1.5" PointX="5.25" PointY="13.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PROYECTOINTERModel.NECESIDADE" Width="1.5" PointX="0.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="PROYECTOINTERModel.OD" Width="1.5" PointX="5.25" PointY="9.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="PROYECTOINTERModel.ORGANIZACIONE" Width="1.5" PointX="0.75" PointY="0.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="PROYECTOINTERModel.sysdiagram" Width="1.5" PointX="9.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="PROYECTOINTERModel.VOLUNTARIO" Width="1.5" PointX="7.5" PointY="2.75" IsExpanded="true" />
+        <AssociationConnector Association="PROYECTOINTERModel.FK_2B7CF67DC1F05EDB" ManuallyRouted="false" />
+        <AssociationConnector Association="PROYECTOINTERModel.FK_FED6DA367DF202BB" ManuallyRouted="false" />
+        <AssociationConnector Association="PROYECTOINTERModel.FK_CC29E0C94F5222D9CCB2DE43" ManuallyRouted="false" />
+        <AssociationConnector Association="PROYECTOINTERModel.FK_2B7CF67D413E7C02" ManuallyRouted="false" />
+        <AssociationConnector Association="PROYECTOINTERModel.ACTIVIDADES_HABILIDADES" ManuallyRouted="false" />
+        <AssociationConnector Association="PROYECTOINTERModel.ACTIVIDADES_NECESIDADES" ManuallyRouted="false" />
+        <AssociationConnector Association="PROYECTOINTERModel.ACTIVIDADES_ODS" ManuallyRouted="false" />
+        <AssociationConnector Association="PROYECTOINTERModel.VOLUNTARIOS_HABILIDADES" ManuallyRouted="false" />
+        <AssociationConnector Association="PROYECTOINTERModel.VOLUNTARIOS_INTERESES" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
