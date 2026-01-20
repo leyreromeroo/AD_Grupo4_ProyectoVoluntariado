@@ -14,7 +14,8 @@ namespace CapaDatos
     using System.Data.Entity.Infrastructure;
     using System.Data.Entity.Core.Objects;
     using System.Linq;
-    
+    using Entidades;
+
     public partial class PROYECTOINTEREntities : DbContext
     {
         public PROYECTOINTEREntities()

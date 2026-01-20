@@ -7,41 +7,26 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace CapaDatos
+namespace Entidades
 {
     using System;
     using System.Collections.Generic;
     
-    public partial class CICLO : IEquatable<CICLO>
+    public partial class HABILIDADE
     {
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2214:DoNotCallOverridableMethodsInConstructors")]
-        public CICLO()
+        public HABILIDADE()
         {
+            this.ACTIVIDADES = new HashSet<ACTIVIDADE>();
             this.VOLUNTARIOS = new HashSet<VOLUNTARIO>();
         }
     
-        public short CURSO { get; set; }
-        public string NOMBRE { get; set; }
+        public int id { get; set; }
+        public string nombre { get; set; }
     
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
+        public virtual ICollection<ACTIVIDADE> ACTIVIDADES { get; set; }
+        [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
         public virtual ICollection<VOLUNTARIO> VOLUNTARIOS { get; set; }
-
-        public override string ToString()
-        {
-            return $"{CURSO}{NOMBRE}";
-        }
-        public override bool Equals(object obj)
-        {
-            return Equals(obj as CICLO);
-        }
-
-        public bool Equals(CICLO other)
-        {
-            return !(other is null)&&
-                   CURSO==other.CURSO&&
-                   NOMBRE==other.NOMBRE;
-        }
     }
-
-
 }

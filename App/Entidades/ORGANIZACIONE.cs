@@ -7,12 +7,12 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace CapaDatos
+namespace Entidades
 {
     using System;
     using System.Collections.Generic;
     
-    public partial class ORGANIZACIONE : IEquatable<ORGANIZACIONE>
+    public partial class ORGANIZACIONE
     {
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2214:DoNotCallOverridableMethodsInConstructors")]
         public ORGANIZACIONE()
@@ -34,20 +34,5 @@ namespace CapaDatos
     
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
         public virtual ICollection<ACTIVIDADE> ACTIVIDADES { get; set; }
-
-        public override string ToString()
-        {
-            return $"{NOMBRE} ({CIF})";
-        }
-        public override bool Equals(object obj)
-        {
-            return Equals(obj as ORGANIZACIONE);
-        }
-
-        public bool Equals(ORGANIZACIONE other)
-        {
-            return !(other is null)&&
-                   CIF==other.CIF;
-        }
     }
 }

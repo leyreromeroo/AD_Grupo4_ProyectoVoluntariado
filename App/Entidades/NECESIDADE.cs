@@ -7,38 +7,23 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace CapaDatos
+namespace Entidades
 {
     using System;
     using System.Collections.Generic;
     
-    public partial class INTERES : IEquatable<INTERES>
+    public partial class NECESIDADE
     {
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2214:DoNotCallOverridableMethodsInConstructors")]
-        public INTERES()
+        public NECESIDADE()
         {
-            this.VOLUNTARIOS = new HashSet<VOLUNTARIO>();
+            this.ACTIVIDADES = new HashSet<ACTIVIDADE>();
         }
     
         public int id { get; set; }
         public string nombre { get; set; }
     
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
-        public virtual ICollection<VOLUNTARIO> VOLUNTARIOS { get; set; }
-
-        public override string ToString()
-        {
-            return $"{nombre}";
-        }
-        public override bool Equals(object obj)
-        {
-            return Equals(obj as INTERES);
-        }
-
-        public bool Equals(INTERES other)
-        {
-            return !(other is null)&&
-                   id==other.id;
-        }
+        public virtual ICollection<ACTIVIDADE> ACTIVIDADES { get; set; }
     }
 }
