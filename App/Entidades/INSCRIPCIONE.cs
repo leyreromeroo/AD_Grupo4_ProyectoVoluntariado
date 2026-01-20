@@ -7,16 +7,19 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace CapaDatos
+namespace Entidades
 {
     using System;
+    using System.Collections.Generic;
     
-    public partial class sp_helpdiagrams_Result
+    public partial class INSCRIPCIONE
     {
-        public string Database { get; set; }
-        public string Name { get; set; }
-        public int ID { get; set; }
-        public string Owner { get; set; }
-        public int OwnerID { get; set; }
+        public int id { get; set; }
+        public string ESTADO { get; set; }
+        public string DNI_VOLUNTARIO { get; set; }
+        public Nullable<short> CODACTIVIDAD { get; set; }
+    
+        public virtual ACTIVIDADE ACTIVIDADE { get; set; }
+        public virtual VOLUNTARIO VOLUNTARIO { get; set; }
     }
 }

@@ -7,13 +7,15 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace CapaDatos
+namespace Entidades
 {
     using System;
+    using System.Collections.Generic;
     
-    public partial class sp_helpdiagramdefinition_Result
+    public partial class doctrine_migration_versions
     {
-        public Nullable<int> version { get; set; }
-        public byte[] definition { get; set; }
+        public string version { get; set; }
+        public Nullable<System.DateTime> executed_at { get; set; }
+        public Nullable<int> execution_time { get; set; }
     }
 }

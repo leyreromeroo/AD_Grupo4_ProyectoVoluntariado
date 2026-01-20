@@ -53,59 +53,18 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="ACTIVIDADE.cs">
-      <DependentUpon>ModeloVoluntariado.tt</DependentUpon>
-    </Compile>
-    <Compile Include="CICLO.cs">
-      <DependentUpon>ModeloVoluntariado.tt</DependentUpon>
-    </Compile>
     <Compile Include="GestionInformes.cs" />
-    <Compile Include="HABILIDADE.cs">
-      <DependentUpon>ModeloVoluntariado.tt</DependentUpon>
-    </Compile>
-    <Compile Include="INSCRIPCIONE.cs">
-      <DependentUpon>ModeloVoluntariado.tt</DependentUpon>
-    </Compile>
-    <Compile Include="INTERES.cs">
-      <DependentUpon>ModeloVoluntariado.tt</DependentUpon>
-    </Compile>
     <Compile Include="ModeloVoluntariado.Context.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
       <DependentUpon>ModeloVoluntariado.Context.tt</DependentUpon>
-    </Compile>
-    <Compile Include="ModeloVoluntariado.cs">
-      <AutoGen>True</AutoGen>
-      <DesignTime>True</DesignTime>
-      <DependentUpon>ModeloVoluntariado.tt</DependentUpon>
     </Compile>
     <Compile Include="ModeloVoluntariado.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
       <DependentUpon>ModeloVoluntariado.edmx</DependentUpon>
     </Compile>
-    <Compile Include="NECESIDADE.cs">
-      <DependentUpon>ModeloVoluntariado.tt</DependentUpon>
-    </Compile>
-    <Compile Include="OD.cs">
-      <DependentUpon>ModeloVoluntariado.tt</DependentUpon>
-    </Compile>
-    <Compile Include="ORGANIZACIONE.cs">
-      <DependentUpon>ModeloVoluntariado.tt</DependentUpon>
-    </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="sp_helpdiagramdefinition_Result.cs">
-      <DependentUpon>ModeloVoluntariado.tt</DependentUpon>
-    </Compile>
-    <Compile Include="sp_helpdiagrams_Result.cs">
-      <DependentUpon>ModeloVoluntariado.tt</DependentUpon>
-    </Compile>
-    <Compile Include="sysdiagram.cs">
-      <DependentUpon>ModeloVoluntariado.tt</DependentUpon>
-    </Compile>
-    <Compile Include="VOLUNTARIO.cs">
-      <DependentUpon>ModeloVoluntariado.tt</DependentUpon>
-    </Compile>
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
@@ -126,11 +85,6 @@
       <Generator>TextTemplatingFileGenerator</Generator>
       <DependentUpon>ModeloVoluntariado.edmx</DependentUpon>
       <LastGenOutput>ModeloVoluntariado.Context.cs</LastGenOutput>
-    </Content>
-    <Content Include="ModeloVoluntariado.tt">
-      <Generator>TextTemplatingFileGenerator</Generator>
-      <DependentUpon>ModeloVoluntariado.edmx</DependentUpon>
-      <LastGenOutput>ModeloVoluntariado.cs</LastGenOutput>
     </Content>
   </ItemGroup>
   <ItemGroup>

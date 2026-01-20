@@ -7,47 +7,25 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace CapaDatos
+namespace Entidades
 {
     using System;
     using System.Collections.Generic;
     
-    public partial class HABILIDADE : IEquatable<HABILIDADE>
+    public partial class OD
     {
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2214:DoNotCallOverridableMethodsInConstructors")]
-        public HABILIDADE()
+        public OD()
         {
             this.ACTIVIDADES = new HashSet<ACTIVIDADE>();
-            this.VOLUNTARIOS = new HashSet<VOLUNTARIO>();
         }
     
         public int id { get; set; }
         public string nombre { get; set; }
+        public string descripcion { get; set; }
+        public string color { get; set; }
     
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
         public virtual ICollection<ACTIVIDADE> ACTIVIDADES { get; set; }
-        [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
-        public virtual ICollection<VOLUNTARIO> VOLUNTARIOS { get; set; }
-
-        public override string ToString()
-        {
-            return $"{nombre}";
-        }
-        public override bool Equals(object obj)
-        {
-            return Equals(obj as HABILIDADE);
-        }
-
-        public bool Equals(HABILIDADE other)
-        {
-            return !(other is null)&&
-                   id==other.id;
-        }
-
-        public override int GetHashCode()
-        {
-            return 1877310944+id.GetHashCode();
-        }
     }
-
 }
