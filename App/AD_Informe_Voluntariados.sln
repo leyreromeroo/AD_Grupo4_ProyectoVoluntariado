@@ -9,7 +9,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CapaDatos", "CapaDatos\Capa
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Entidades", "Entidades\Entidades.csproj", "{0693D576-D29A-4651-B72F-6140E97DD1F3}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuscarServidor", "..\..\..\DAM 2 25-26\AD\Segundo Trimestre\01 Entity Framework\TeoríaEntityFramework\BuscarServidor\BuscarServidor.csproj", "{F32EA2A6-0B15-4994-B261-AA1C4C879770}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuscarServidor", "BuscarServidor\BuscarServidor.csproj", "{F32EA2A6-0B15-4994-B261-AA1C4C879770}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

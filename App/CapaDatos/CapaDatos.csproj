@@ -88,7 +88,7 @@
     </Content>
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\..\..\..\DAM 2 25-26\AD\Segundo Trimestre\01 Entity Framework\TeoríaEntityFramework\BuscarServidor\BuscarServidor.csproj">
+    <ProjectReference Include="..\BuscarServidor\BuscarServidor.csproj">
       <Project>{f32ea2a6-0b15-4994-b261-aa1c4c879770}</Project>
       <Name>BuscarServidor</Name>
     </ProjectReference>

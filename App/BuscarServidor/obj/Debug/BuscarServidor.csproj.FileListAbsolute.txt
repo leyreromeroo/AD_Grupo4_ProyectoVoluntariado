@@ -4,3 +4,10 @@ C:\Users\maria\Desktop\Trabajando\Modulos\Acceso Datos\03Alojamientos\03Alojamie
 C:\Users\maria\Desktop\Trabajando\Modulos\Acceso Datos\03Alojamientos\03AlojamientosConLinQ\BuscarServidor\obj\Debug\BuscarServidor.csproj.CoreCompileInputs.cache
 C:\Users\maria\Desktop\Trabajando\Modulos\Acceso Datos\03Alojamientos\03AlojamientosConLinQ\BuscarServidor\obj\Debug\BuscarServidor.dll
 C:\Users\maria\Desktop\Trabajando\Modulos\Acceso Datos\03Alojamientos\03AlojamientosConLinQ\BuscarServidor\obj\Debug\BuscarServidor.pdb
+C:\Users\leyre\Desktop\AD_Grupo4_ProyectoVoluntariado\AD_Grupo4_ProyectoVoluntariado\App\BuscarServidor\bin\Debug\BuscarServidor.dll.config
+C:\Users\leyre\Desktop\AD_Grupo4_ProyectoVoluntariado\AD_Grupo4_ProyectoVoluntariado\App\BuscarServidor\bin\Debug\BuscarServidor.dll
+C:\Users\leyre\Desktop\AD_Grupo4_ProyectoVoluntariado\AD_Grupo4_ProyectoVoluntariado\App\BuscarServidor\bin\Debug\BuscarServidor.pdb
+C:\Users\leyre\Desktop\AD_Grupo4_ProyectoVoluntariado\AD_Grupo4_ProyectoVoluntariado\App\BuscarServidor\obj\Debug\BuscarServidor.csproj.AssemblyReference.cache
+C:\Users\leyre\Desktop\AD_Grupo4_ProyectoVoluntariado\AD_Grupo4_ProyectoVoluntariado\App\BuscarServidor\obj\Debug\BuscarServidor.csproj.CoreCompileInputs.cache
+C:\Users\leyre\Desktop\AD_Grupo4_ProyectoVoluntariado\AD_Grupo4_ProyectoVoluntariado\App\BuscarServidor\obj\Debug\BuscarServidor.dll
+C:\Users\leyre\Desktop\AD_Grupo4_ProyectoVoluntariado\AD_Grupo4_ProyectoVoluntariado\App\BuscarServidor\obj\Debug\BuscarServidor.pdb
